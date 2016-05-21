@@ -13,6 +13,16 @@ Go to "Tools" > "Board: <some board>" > "Boards Manager ...", search for "esp" a
 
 Now go to "Tools" > "Board: <some board>" and choose "NodeMCU 1.0 (ESP-12E Module)", set CPU frequency to 80 MHz, and Flash size to "4M (1M SPIFFS)"leave upload spped at 115200. Select the right COM port.
 
+## Used Libraries
+Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the following libraries by searching for them and installing:
+- WiFiManager by @tzapu (tested with version 0.11.0)
+  https://github.com/tzapu/WiFiManager
+- WebSockets by @Links2004 (tested with version 2.0.2)
+  https://github.com/Links2004/arduinoWebSockets
+- Adafruit NeoPixel by @adafruit (tested with 1.0.5)
+  https://github.com/adafruit/Adafruit_NeoPixel
+  
+
 ## Compiling and upload
 Now open the MC Lighting Arduino sketch in the IDE via "File" > "Open ...". Have a look at the "definitions.h" and change the values here to fit your setup:
 ```c
