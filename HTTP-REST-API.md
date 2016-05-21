@@ -1,5 +1,3 @@
-# HTTP REST API
-
 ## Generic
 
 ```HTTP
