@@ -1,4 +1,3 @@
-# Software installation
 You need to complete the following steps to build your development environment that enables you to flash the Mc Lighting software to the ESP8622.
 
 ## Arduino Software (tested with 1.6.8)
