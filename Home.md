@@ -7,3 +7,6 @@
 ### API documentation:
 * [HTTP REST-API](HTTP-REST-API)
 * [WebSocket-API](WebSocket-API)
+
+### Clients
+* [Homebridge](Homebridge-Client)
