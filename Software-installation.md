@@ -4,7 +4,7 @@ You need to complete the following steps to build your development environment t
 Download and install the arduino software (IDE) at https://www.arduino.cc/en/Main/Software
 
 ## ESP8266 board support for arduino IDE
-In the Arduino IDE open the preferences dialog and enter the following URL as "Additional Boards Manger URL":\
+In the Arduino IDE open the preferences dialog and enter the following URL as "Additional Boards Manger URL":
 http://arduino.esp8266.com/stable/package_esp8266com_index.json
 ![Preferences](https://raw.githubusercontent.com/toblum/McLighting/master/documentation/pics/arduino_preferences.png)
 
