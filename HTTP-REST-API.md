@@ -43,6 +43,29 @@ analog: Value for A0.
 gpio: All GPIO statuses.
 ```
 
+```HTTP
+[GET] /restart HTTP/1.0
+
+Restarts the ESP8266.
+
+Parameter:
+
+Result: [text/plain]
+restarting...
+```
+
+```HTTP
+[GET] /upload HTTP/1.0
+
+Shows minimal upload form.
+
+Parameter:
+
+Result: [text/html]
+Minimal upload form.
+```
+
+
 ## Light control
 
 ```HTTP
