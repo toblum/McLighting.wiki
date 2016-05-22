@@ -56,4 +56,4 @@ Next step is to upload the webpages to the ESP8266. This is done that way:
 1. Go to [http://YOUR_ESP8266_HOSTNAME_OR_IP/upload](http://YOUR_ESP8266_HOSTNAME_OR_IP/upload).
 2. A simple upload form should appear.
 3. Upload the [index.htm](../blob/master/clients/web/build/index.htm) from the webclient directory.
-4. Optional: Upload the [edit.htm.gz](../../blob/master/Arduino/McLighting/data/edit.htm.gz) to get a editor for your filesystem via [http://YOUR_ESP8266_HOSTNAME_OR_IP/edit](http://YOUR_ESP8266_HOSTNAME_OR_IP/edit).
+4. Optional: Upload the [edit.htm.gz](../blob/master/Arduino/McLighting/data/edit.htm.gz) to get a editor for your filesystem via [http://YOUR_ESP8266_HOSTNAME_OR_IP/edit](http://YOUR_ESP8266_HOSTNAME_OR_IP/edit).
