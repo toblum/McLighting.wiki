@@ -38,3 +38,22 @@ Now you have done everything to get all the dependencies. You should now be able
 Please verify that you have connected the ESP board correctly to your computer via USB and that the correct COM port is chosen.
 
 Now you should be able to upload the compiled sketch to the board via "Sketch" > "Upload" (or by clicking the right arrow in the tool bar).
+
+## Connecting to your WiFi
+The next step is to connect the ESP8266 to your wifi. The project uses the great [WiFiManger library](https://github.com/tzapu/WiFiManager) to provide a captive portal.
+
+The steps are shown in detail here: https://github.com/tzapu/WiFiManager#how-it-works
+
+In short words:
+* Start up your ESP8266, the little LED on the module should blink now.
+* The ESP8266 opens up a new WiFi Network with the name you provided in the [definitions.h](../blob/master/Arduino/McLighting/definitions.h).
+* Connect your PC or Smartphone to the Wifi and follow the steps to provide your WiFi credentials.
+* The ESP8266 restarts and should be reachable via it's name or IP (have a look at the debug output in the Arduino software).
+
+## Upload the webpage to the SPIFFS filesystem
+Next step is to upload the webpages to the ESP8266. This is done that way:
+
+1. Go to [http://YOUR_ESP8266_HOSTNAME_OR_IP/upload](http://YOUR_ESP8266_HOSTNAME_OR_IP/upload).
+2. A simple upload form should appear.
+3. Upload the [index.htm](../blob/master/clients/web/build/index.htm) from the webclient directory.
+4. Optional: Upload the [edit.htm.gz](../../blob/master/Arduino/McLighting/data/edit.htm.gz) to get a editor for your filesystem via [http://YOUR_ESP8266_HOSTNAME_OR_IP/edit](http://YOUR_ESP8266_HOSTNAME_OR_IP/edit).
