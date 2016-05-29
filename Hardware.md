@@ -5,8 +5,13 @@
 
 ## Wiring
 
-Fritzing: 
+Assembly when using only a limited number of LEDs: 
 ![Wiring schema](https://raw.githubusercontent.com/toblum/McLighting/master/documentation/pics/McLighting-NodeMCU_Board.png)
+
+Alternative assembly with level shifter for more LEDs:
+![Wiring schema](https://raw.githubusercontent.com/toblum/McLighting/master/documentation/pics/McLighting-NodeMCU_Board_Levelshifter.png)
+
+Be careful when Assembling. The LED strips are quite sensitive concerning power supply. See https://learn.adafruit.com/adafruit-neopixel-uberguide for more information.
 
 Parts via:
 - https://github.com/squix78/esp8266-fritzing-parts
