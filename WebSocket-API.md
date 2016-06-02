@@ -66,9 +66,15 @@ Where <lightmode> is one of the following:
 - theaterchaseRainbow (Starts theaterchase effect with changing colors.)
 - tv (Starts TV simulator.)
 
-
-Set brightness.
+Set mode.
 
 Result: OK
 ```
 
+```HTTP
+Payload: $
+
+Get status info as JSON.
+
+Result: {"mode":0, "delay_ms":50, "brightness":255, "color":[255, 20, 147]}
+```
