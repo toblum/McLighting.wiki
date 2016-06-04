@@ -55,6 +55,17 @@ restarting...
 ```
 
 ```HTTP
+[GET] /reset_wlan HTTP/1.0
+
+Resets WLAN settings and restarts the ESP8266.
+
+Parameter:
+
+Result: [text/plain]
+Restarting into captive portal...
+```
+
+```HTTP
 [GET] /upload HTTP/1.0
 
 Shows minimal upload form.
