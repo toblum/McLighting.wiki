@@ -1,10 +1,10 @@
 ## Welcome to the McLighting wiki!
 
-### Installation:
+### Installation
 * [Software installation](Software installation)
 * [Hardware](Hardware)
 
-### API documentation:
+### API documentation
 * [HTTP REST-API](HTTP-REST-API)
 * [WebSocket-API](WebSocket-API)
 
