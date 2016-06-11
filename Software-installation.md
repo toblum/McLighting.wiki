@@ -44,6 +44,9 @@ The next step is to connect the ESP8266 to your wifi. The project uses the great
 
 The steps are shown in detail here: https://github.com/tzapu/WiFiManager#how-it-works
 
+I also created a little video that shows the steps:  
+[![Captive Portal](https://j.gifs.com/9rNB2Y.gif)](https://youtu.be/wnLzqFQ4y_I)
+
 In short words:
 * Start up your ESP8266, the little LED on the module should blink now.
 * The ESP8266 opens up a new WiFi Network with the name you provided in the [definitions.h](../blob/master/Arduino/McLighting/definitions.h).
