@@ -9,5 +9,5 @@
 * [WebSocket-API](WebSocket-API)
 
 ### Clients
-* [Homebridge wwith Siri](Homebridge-Client)
+* [Homebridge with Siri](Homebridge-Client)
 * [Pebble](Pebble App)
