@@ -72,6 +72,39 @@ Result: OK
 ```
 
 ```HTTP
+Payload: ~ (Version >= 2.0)
+
+Gets the list of avilable animation modes as JSON.
+
+Result:
+[
+  {
+    "mode": 0,
+    "name": "Static"
+  },
+  {
+    "mode": 1,
+    "name": "Blink"
+  },
+  {
+    "mode": 2,
+    "name": "Breath"
+  },
+  ...
+]
+```
+
+```HTTP
+Payload: /<animation_mode_id> (Version >= 2.0)
+
+Where <animation_mode_id> is on from the list you get with "~"
+
+Set animation mode.
+
+Result: OK
+```
+
+```HTTP
 Payload: $
 
 Get status info as JSON.
