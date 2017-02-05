@@ -1,6 +1,6 @@
 You need to complete the following steps to build your development environment that enables you to flash the Mc Lighting software to the ESP8622.
 
-## Arduino Software (tested with 1.6.8)
+## Arduino Software (tested with 1.8.1)
 Download and install the arduino software (IDE) at https://www.arduino.cc/en/Main/Software
 
 ## ESP8266 board support for arduino IDE
@@ -8,19 +8,21 @@ In the Arduino IDE open the preferences dialog and enter the following URL as "A
 http://arduino.esp8266.com/stable/package_esp8266com_index.json
 ![Preferences](https://raw.githubusercontent.com/toblum/McLighting/master/documentation/pics/arduino_preferences.png)
 
-Go to "Tools" > "Board: <some board>" > "Boards Manager ...", search for "esp" and install the "esp8266 by ESP8266 Community" in version 2.2.0 (https://github.com/esp8266/Arduino):
+Go to "Tools" > "Board: <some board>" > "Boards Manager ...", search for "esp" and install the "esp8266 by ESP8266 Community" in version 2.3.0 (https://github.com/esp8266/Arduino):
 ![Preferences](https://raw.githubusercontent.com/toblum/McLighting/master/documentation/pics/arduino_boards_manager.png)
 
 Now go to "Tools" > "Board: <some board>" and choose "NodeMCU 1.0 (ESP-12E Module)", set CPU frequency to 80 MHz, and Flash size to "4M (1M SPIFFS)"leave upload spped at 115200. Select the right COM port.
 
 ## Used Libraries
 Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the following libraries by searching for them and installing:
-- WiFiManager by @tzapu (tested with version 0.11.0)
+- WiFiManager by @tzapu (tested with version 0.12.0)
   https://github.com/tzapu/WiFiManager
-- WebSockets by @Links2004 (tested with version 2.0.2)
+- WebSockets by @Links2004 (tested with version 2.0.5)
   https://github.com/Links2004/arduinoWebSockets
-- Adafruit NeoPixel by @adafruit (tested with 1.0.5)
+- Adafruit NeoPixel by @adafruit (tested with 1.0.6)
   https://github.com/adafruit/Adafruit_NeoPixel
+
+Go to: https://github.com/kitesurfer1404/WS2812FX and download the library repository as ZIP. Load that library into to Arduino software by: "Sketch > Include Library > Add .ZIP Library".
   
 
 ## Compiling and upload
@@ -58,5 +60,5 @@ Next step is to upload the webpages to the ESP8266. This is done that way:
 
 1. Go to [http://YOUR_ESP8266_HOSTNAME_OR_IP/upload](http://YOUR_ESP8266_HOSTNAME_OR_IP/upload).
 2. A simple upload form should appear.
-3. Upload the [index.htm](../blob/master/clients/web/build/index.htm) from the webclient directory.
+3. Upload the [index.htm](../blob/master/clients/web/build/index.htm) from the "McLighting\clients\web\build" directory.
 4. Optional: Upload the [edit.htm.gz](../blob/master/Arduino/McLighting/data/edit.htm.gz) to get a editor for your filesystem via [http://YOUR_ESP8266_HOSTNAME_OR_IP/edit](http://YOUR_ESP8266_HOSTNAME_OR_IP/edit).
