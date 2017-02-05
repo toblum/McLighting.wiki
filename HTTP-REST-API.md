@@ -161,6 +161,43 @@ Result: [application/json]
 Status JSON (see /status)
 ```
 
+```HTTP
+[GET] /get_modes HTTP/1.0 (Version >= 2.0)
+
+Gets the list of avilable animation modes as JSON.
+
+Parameter:
+
+Result: [application/json]
+[
+  {
+    "mode": 0,
+    "name": "Static"
+  },
+  {
+    "mode": 1,
+    "name": "Blink"
+  },
+  {
+    "mode": 2,
+    "name": "Breath"
+  },
+  ...
+]
+```
+
+```HTTP
+[GET] /set_mode HTTP/1.0
+
+Activates the given animation mode.
+
+Parameter:
+m: Value for mode (0-n), see /get_modes for animation id
+
+Result: [application/json]
+Status JSON (see /status)
+```
+
 ## SPIFFS webserver
 ```HTTP
 [GET] /list HTTP/1.0
