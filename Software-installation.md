@@ -50,7 +50,7 @@ I also created a little video that shows the steps:
 [![Captive Portal](https://j.gifs.com/9rNB2Y.gif)](https://youtu.be/wnLzqFQ4y_I)
 
 In short words:
-* Start up your ESP8266, the little LED on the module should blink now.
+* Start up your ESP8266, the little LED on the module should blink now and the LEDs should all green.
 * The ESP8266 opens up a new WiFi Network with the name you provided in the [definitions.h](../blob/master/Arduino/McLighting/definitions.h).
 * Connect your PC or Smartphone to the Wifi and follow the steps to provide your WiFi credentials.
 * The ESP8266 restarts and should be reachable via it's name or IP (have a look at the debug output in the Arduino software).
