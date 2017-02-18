@@ -33,7 +33,11 @@ Now open the MC Lighting Arduino sketch in the IDE via "File" > "Open ...". Have
 #define NUMLEDS 12    // Number of leds in the strip
 
 #define HOSTNAME "ESP8266_01"   // Friedly hostname
+
+// #define ENABLE_OTA    // If defined, enable Arduino OTA code.
 ```
+
+If you want to use [Arduino OTA](http://esp8266.github.io/Arduino/versions/2.0.0/doc/ota_updates/ota_updates.html) functionality, uncomment the "ENABLE_OTA" line.
 
 Now you have done everything to get all the dependencies. You should now be able to build the software by choosing "Sketch" > "Verify / Compile" (or clicking the tick mark in the tool bar).
 
