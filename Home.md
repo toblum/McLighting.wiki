@@ -1,7 +1,7 @@
 ## Welcome to the McLighting wiki!
 
 ### Installation
-* [Software installation](Software installation)
+* [Software installation](Software-installation)
 * [Hardware](Hardware)
 
 ### API documentation
@@ -10,4 +10,4 @@
 
 ### Clients
 * [Homebridge with Siri](Homebridge-Client)
-* [Pebble](Pebble App)
+* [Pebble](Pebble-App)
