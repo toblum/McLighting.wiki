@@ -85,8 +85,8 @@ Minimal upload form.
 Sets the brightness to the given value.
 
 Parameter:
-c: Value from 0 (off) to 255 (full brightness)
-p: Value from 0 (off) to 100 (full brightness)
+p: Value from 0 (off) to 255 (full brightness)
+c: Value from 0 (off) to 100 (full brightness)
 
 Result: [application/json]
 Status JSON(see /status)
