@@ -66,6 +66,17 @@ Restarting into captive portal...
 ```
 
 ```HTTP
+[GET] /start_config_ap HTTP/1.0
+
+Start config AP.
+
+Parameter:
+
+Result: [text/plain]
+Starting config AP ...
+```
+
+```HTTP
 [GET] /upload HTTP/1.0
 
 Shows minimal upload form.
