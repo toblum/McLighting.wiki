@@ -7,6 +7,7 @@
 ### API documentation
 * [HTTP REST-API](HTTP-REST-API)
 * [WebSocket-API](WebSocket-API)
+* [MQTT-API](MQTT-API)
 
 ### Clients
 * [Homebridge with Siri](Homebridge-Client)
