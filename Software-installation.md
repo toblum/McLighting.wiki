@@ -30,14 +30,18 @@ Now open the MC Lighting Arduino sketch in the IDE via "File" > "Open ...". Have
 ```c
 // Neopixel
 #define PIN 5         // PIN where neopixel / WS2811 strip is attached
-#define NUMLEDS 12    // Number of leds in the strip
+#define NUMLEDS 24    // Number of leds in the strip
 
-#define HOSTNAME "ESP8266_01"   // Friedly hostname
+const char HOSTNAME[] = "ESP8266_01";   // Friedly hostname
 
-// #define ENABLE_OTA    // If defined, enable Arduino OTA code.
+#define ENABLE_OTA    // If defined, enable Arduino OTA code.
+
+#define ENABLE_MQTT   // If defined, enable MQTT client code.
 ```
 
-If you want to use [Arduino OTA](http://esp8266.github.io/Arduino/versions/2.0.0/doc/ota_updates/ota_updates.html) functionality, uncomment the "ENABLE_OTA" line.
+If you don't want to use [Arduino OTA](http://esp8266.github.io/Arduino/versions/2.0.0/doc/ota_updates/ota_updates.html) functionality, comment or delete the "ENABLE_OTA" line, e.g. `//#define ENABLE_OTA`.
+
+If you don't want to use [MQTT-API](MQTT-API) functionality, comment or delete the "ENABLE_MQTT" line, e.g. `//#define ENABLE_MQTT`.
 
 Now you have done everything to get all the dependencies. You should now be able to build the software by choosing "Sketch" > "Verify / Compile" (or clicking the tick mark in the tool bar).
 
@@ -52,6 +56,8 @@ The steps are shown in detail here: https://github.com/tzapu/WiFiManager#how-it-
 
 I also created a little video that shows the steps:  
 [![Captive Portal](https://j.gifs.com/9rNB2Y.gif)](https://youtu.be/wnLzqFQ4y_I)
+
+If you have eabled [MQTT-API](MQTT-API) you should enter your credentials here.
 
 In short words:
 * Start up your ESP8266, the little LED on the module should blink now and the LEDs should all green.
