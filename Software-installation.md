@@ -26,6 +26,8 @@ Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the foll
   https://github.com/knolleary/pubsubclient/
 
 Go to: https://github.com/kitesurfer1404/WS2812FX and download the library repository as ZIP. Load that library into to Arduino software by: "Sketch > Include Library > Add .ZIP Library".
+
+Important note (as of 16.09.2017). Please use the version https://github.com/kitesurfer1404/WS2812FX/tree/049a1ee0fd1c3dfb4ed917b59850ed061a079fd3 of WS2812FX, as the newest version is not yet compatible with McLighting.
   
 
 ## Compiling and upload
