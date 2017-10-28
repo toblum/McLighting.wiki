@@ -115,6 +115,29 @@ Value from 0 to 100.
 ```
 
 ```HTTP
+[GET] /get_speed HTTP/1.0
+
+Gets the effect speed as value.
+
+Parameter:
+
+Result: [text/plain]
+Value from 0 to 255.
+```
+
+```HTTP
+[GET] /set_speed HTTP/1.0
+
+Sets the effect speed as value.
+
+Parameter:
+d: Value from 0 (max slow) to 255 (full speed)
+
+Result: [application/json]
+Status JSON(see /status)
+```
+
+```HTTP
 [GET] /get_switch HTTP/1.0
 
 Gets the light status (switch on/off) as boolean value.
