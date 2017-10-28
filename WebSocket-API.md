@@ -25,7 +25,7 @@ Result: OK
 ```HTTP
 Payload: !<numled><hexrgb>
 
-Where <numled> is the number of the led, e.g. 01.
+Where <numled> is the number of the led (starting with 00), e.g. 01.
 Where <hexrgb> is the color as HEX, e.g. 04d2ff.
 
 Light single LEDs in the given color.
