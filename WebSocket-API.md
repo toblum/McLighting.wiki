@@ -34,6 +34,17 @@ Result: OK
 ```
 
 ```HTTP
+Payload: +[numled][hexrgb]+[numled][hexrgb]+[numled][hexrgb] [...]
+
+Where <numled> is the number of the led (starting with 00), e.g. 01.
+Where <hexrgb> is the color as HEX, e.g. 04d2ff.
+
+Light multiple LEDs in the given colors.
+
+Result: OK
+```
+
+```HTTP
 Payload: ?<delay>
 
 Where <delay> is the delay in ms.
