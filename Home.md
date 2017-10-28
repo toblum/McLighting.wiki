@@ -12,3 +12,4 @@
 ### Clients
 * [Homebridge with Siri](Homebridge-Client)
 * [Pebble](Pebble-App)
+* [Autocycling](Autocycling)
