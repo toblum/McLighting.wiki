@@ -45,6 +45,21 @@ Result: OK
 ```
 
 ```HTTP
+Payload: R[rangstart_led][rangend_led][hexrgb]R[rangstart_led][rangend_led][hexrgb]R[rangstart_led][rangend_led][hexrgb] [...]
+
+Where <rangstart_led> is the start number of the range (numbers starting with 00), e.g. 00.
+Where <rangend_led> is the end number of the range (numbers starting with 00), e.g. 09.
+Where <hexrgb> is the color as HEX, e.g. 04d2ff.
+
+Can be repeated multiple times.
+Example: R0009ffffffR1019ff0000 lights the first 10 LEDs white and the next 10 red
+
+Light multiple LED ranges in the given colors.
+
+Result: OK
+```
+
+```HTTP
 Payload: ?<delay>
 
 Where <delay> is the delay in ms.
