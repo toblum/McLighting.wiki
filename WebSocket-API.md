@@ -60,11 +60,11 @@ Result: OK
 ```
 
 ```HTTP
-Payload: ?<delay>
+Payload: ?<speed>
 
-Where <delay> is the delay in ms.
+Where <speed> is the speed from 0 to 255.
 
-Set delay in ms.
+Set spped.
 
 Result: OK
 ```
