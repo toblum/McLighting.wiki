@@ -1,6 +1,6 @@
 You need to complete the following steps to build your development environment that enables you to flash the Mc Lighting software to the ESP8622.
 
-## Arduino Software (tested with 1.8.1)
+## Arduino Software (tested with 1.8.5)
 Download and install the arduino software (IDE) at https://www.arduino.cc/en/Main/Software
 
 ## ESP8266 board support for arduino IDE
@@ -11,15 +11,15 @@ http://arduino.esp8266.com/stable/package_esp8266com_index.json
 Go to "Tools" > "Board: <some board>" > "Boards Manager ...", search for "esp" and install the "esp8266 by ESP8266 Community" in version 2.3.0 (https://github.com/esp8266/Arduino):
 ![Preferences](https://raw.githubusercontent.com/toblum/McLighting/master/documentation/pics/arduino_boards_manager.png)
 
-Now go to "Tools" > "Board: <some board>" and choose "NodeMCU 1.0 (ESP-12E Module)", set CPU frequency to 80 MHz, and Flash size to "4M (1M SPIFFS)"leave upload spped at 115200. Select the right COM port.
+Now go to "Tools" > "Board: <some board>" and choose "NodeMCU 1.0 (ESP-12E Module)", set CPU frequency to 80 MHz, and Flash size to "4M (1M SPIFFS)" (ESP_01 user, please choose "512K (128K SPIFFS)") leave upload speed at 115200 (you could try to set it higher if it makes no problems). Select the right COM port.
 
 ## Used Libraries
 Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the following libraries by searching for them and installing:
 - WiFiManager by @tzapu (tested with version 0.12.0)
   https://github.com/tzapu/WiFiManager
-- WebSockets by @Links2004 (tested with version 2.0.6)
+- WebSockets by @Links2004 (tested with version 2.0.9)
   https://github.com/Links2004/arduinoWebSockets
-- Adafruit NeoPixel by @adafruit (tested with 1.1.2)
+- Adafruit NeoPixel by @adafruit (tested with 1.1.3)
   https://github.com/adafruit/Adafruit_NeoPixel
 - Optional: PubSubClient by @knolleary (tested with 2.6.0)
   Only when you have activated MQTT in definitions.h.
@@ -44,7 +44,7 @@ const char HOSTNAME[] = "ESP8266_01";   // Friedly hostname
 
 If you don't want to use [Arduino OTA](http://esp8266.github.io/Arduino/versions/2.0.0/doc/ota_updates/ota_updates.html) functionality, comment or delete the "ENABLE_OTA" line, e.g. `//#define ENABLE_OTA`.
 
-If you don't want to use [MQTT-API](MQTT-API) functionality, comment or delete the "ENABLE_MQTT" line, e.g. `//#define ENABLE_MQTT`.
+If you don't want to use [MQTT-API](MQTT-API) functionality, comment or delete the "ENABLE_MQTT" line, e.g. `//#define ENABLE_MQTT`. Make sure that you set a unique mqtt_clientid for each McLighting.
 
 Now you have done everything to get all the dependencies. You should now be able to build the software by choosing "Sketch" > "Verify / Compile" (or clicking the tick mark in the tool bar).
 
@@ -73,5 +73,7 @@ Next step is to upload the webpages to the ESP8266. This is done that way:
 
 1. Go to [http://YOUR_ESP8266_HOSTNAME_OR_IP/upload](http://YOUR_ESP8266_HOSTNAME_OR_IP/upload).
 2. A simple upload form should appear.
-3. Upload the [index.htm](../blob/master/clients/web/build/index.htm) from the "McLighting\clients\web\build" directory.
+3. Upload the [index.htm](../blob/master/clients/web/build/index.htm) from the "McLighting\clients\web\build" directory. You should see a blank page as a result.
 4. Optional: Upload the [edit.htm.gz](../blob/master/Arduino/McLighting/data/edit.htm.gz) to get a editor for your filesystem via [http://YOUR_ESP8266_HOSTNAME_OR_IP/upload](http://YOUR_ESP8266_HOSTNAME_OR_IP/upload).
+
+If upload doesn't work, please check if your setting for "Flash size" in the Arduino IDE is correct (at least 128K SPIFFS size).
