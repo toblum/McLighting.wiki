@@ -3,6 +3,7 @@
 ### Installation
 * [Software installation](Software-installation)
 * [Hardware](Hardware)
+* [Button control](Button-control)
 
 ### API documentation
 * [HTTP REST-API](HTTP-REST-API)
