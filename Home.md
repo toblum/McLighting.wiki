@@ -11,6 +11,7 @@
 * [MQTT-API](MQTT-API)
 
 ### Clients
+* [Homeassistant integration](Homeassistant-integration)
 * [Homebridge with Siri](Homebridge-Client)
 * [Pebble](Pebble-App)
 * [Autocycling](Autocycling)
