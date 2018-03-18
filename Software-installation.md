@@ -17,13 +17,16 @@ Now go to "Tools" > "Board: <some board>" and choose "NodeMCU 1.0 (ESP-12E Modul
 Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the following libraries by searching for them and installing:
 - WiFiManager by @tzapu (tested with version 0.12.0)
   https://github.com/tzapu/WiFiManager
-- WebSockets by @Links2004 (tested with version 2.0.9)
+- WebSockets by @Links2004 (tested with version 2.1.0)
   https://github.com/Links2004/arduinoWebSockets
-- Adafruit NeoPixel by @adafruit (tested with 1.1.3)
+- Adafruit NeoPixel by @adafruit (tested with 1.1.6)
   https://github.com/adafruit/Adafruit_NeoPixel
 - Optional: PubSubClient by @knolleary (tested with 2.6.0)
   Only when you have activated MQTT in definitions.h.
   https://github.com/knolleary/pubsubclient/
+- Optional: ArduinoJson by @bblanchon (tested with 5.13.1)
+  Only when you have activated Homeassistant integration in definitions.h.
+  https://arduinojson.org/
 
 Go to: https://github.com/kitesurfer1404/WS2812FX and download the library repository as ZIP. Load that library into to Arduino software by: "Sketch > Include Library > Add .ZIP Library".
 
