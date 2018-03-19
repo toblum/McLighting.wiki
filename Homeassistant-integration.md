@@ -18,7 +18,7 @@ The in-topic consumes JSON formatted data with the following structure:
 		"g": 100,
 		"b": 10
 	},
-	"color_temp": 24
+	"color_temp": 24,
 	"effect": "Rainbow",
 	"state": "ON"
 }
