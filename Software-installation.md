@@ -15,20 +15,35 @@ Now go to "Tools" > "Board: <some board>" and choose "NodeMCU 1.0 (ESP-12E Modul
 
 ## Used Libraries
 Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the following libraries by searching for them and installing:
-- WiFiManager by @tzapu (tested with version 0.12.0)
+- WiFiManager by @tzapu (tested with version 0.12.0)  
   https://github.com/tzapu/WiFiManager
-- WebSockets by @Links2004 (tested with version 2.1.0)
+- WebSockets by @Links2004 (tested with version 2.1.0)  
   https://github.com/Links2004/arduinoWebSockets
-- Adafruit NeoPixel by @adafruit (tested with 1.1.6)
+- Adafruit NeoPixel by @adafruit (tested with 1.1.6)  
   https://github.com/adafruit/Adafruit_NeoPixel
-- Optional: PubSubClient by @knolleary (tested with 2.6.0)
-  Only when you have activated MQTT in definitions.h.
-  https://github.com/knolleary/pubsubclient/
-- Optional: ArduinoJson by @bblanchon (tested with 5.13.1)
-  Only when you have activated Homeassistant integration in definitions.h.
+- ArduinoJson by @bblanchon (tested with 5.13.1)  
+  Only when you have activated Homeassistant integration in definitions.h.  
   https://arduinojson.org/
-
-Go to: https://github.com/kitesurfer1404/WS2812FX and download the library repository as ZIP. Load that library into to Arduino software by: "Sketch > Include Library > Add .ZIP Library".
+- AMQTT integration (enabled by default)
+  - Async MQTT by @marvinroger (tested with 0.8.1)  
+    Only when you have activated AMQTT in definitions.h.  
+    https://github.com/marvinroger/async-mqtt-client
+  - Needs ESPAsyncTCP:
+    https://github.com/me-no-dev/ESPAsyncTCP  
+    (Download the library repository as ZIP. Load that library into to Arduino software by: "Sketch > Include Library > Add .ZIP Library".)
+- MQTT (Alternative to AMQTT)
+  - PubSubClient by @knolleary (tested with 2.6.0)
+    Only when you have activated MQTT in definitions.h.
+    https://github.com/knolleary/pubsubclient/
+- WS2812FX by kitesurfer1404 (enabled by default)
+  - Go to: https://github.com/kitesurfer1404/WS2812FX and download the library repository as ZIP.  
+    Load that library into to Arduino software by: "Sketch > Include Library > Add .ZIP Library".
+- NeoAnimationFX by @debsahu (Alternative to WS2812FX)
+  - Go to: https://github.com/debsahu/NeoAnimationFX and download the library repository as ZIP.  
+    Load that library into to Arduino software by: "Sketch > Include Library > Add .ZIP Library".
+  - Needs NeoPixelBus by @Makuna (tested with 2.2.9)  
+    https://github.com/Makuna/NeoPixelBus  
+    Install via library manager  
 
   
 ## Compiling and upload
