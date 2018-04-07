@@ -30,7 +30,7 @@ The in-topic consumes JSON formatted data with the following structure:
 * color_temp: Color temperature in [mireds](https://en.wikipedia.org/wiki/Mired)
 * effect: Name of the effect like defined in [WS2812FX](https://github.com/toblum/McLighting/blob/master/clients/HomeAssistant/light.yaml) - case sensitive.
 * state: "ON" or "OFF"
-*speed: Value 0-255
+* speed: Value 0 - 255
 
 ### out-topic format
 Contains the current mode as JSON. 
