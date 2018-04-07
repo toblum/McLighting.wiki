@@ -4,7 +4,6 @@ The integration into Homeassistant is enabled by default. You could enable/disab
 When you have Homeassistant integration enabled, there are three additional topics available:
 * home/**HOSTNAME**_ha/state/in
 * home/**HOSTNAME**_ha/state/out
-* home/**HOSTNAME**_ha/speed
 Where **HOSTNAME** is the current hostname set in definitions.h.
 
 ### in-topic format
@@ -18,6 +17,7 @@ The in-topic consumes JSON formatted data with the following structure:
 		"g": 100,
 		"b": 10
 	},
+	"speed": 194,
 	"color_temp": 24,
 	"effect": "Rainbow",
 	"state": "ON"
@@ -30,6 +30,7 @@ The in-topic consumes JSON formatted data with the following structure:
 * color_temp: Color temperature in [mireds](https://en.wikipedia.org/wiki/Mired)
 * effect: Name of the effect like defined in [WS2812FX](https://github.com/toblum/McLighting/blob/master/clients/HomeAssistant/light.yaml) - case sensitive.
 * state: "ON" or "OFF"
+*speed: Value 0-255
 
 ### out-topic format
 Contains the current mode as JSON. 
@@ -44,13 +45,12 @@ Example:
 		"g": 86,
 		"b": 0
 	},
+	"speed": 194,
+	"color_temp": 24,
 	"brightness": 100,
 	"effect": "Static"
 }
 ```
-
-### speed-topic format
-Speed as value from 0 to 255.
 
 ## Homeassistant config
 You can find a sample config [here](https://github.com/toblum/McLighting/blob/master/clients/HomeAssistant/light.yaml).
