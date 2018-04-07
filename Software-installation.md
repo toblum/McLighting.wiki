@@ -53,16 +53,17 @@ Now open the MC Lighting Arduino sketch in the IDE via "File" > "Open ...". Have
 #define PIN 5         // PIN where neopixel / WS2811 strip is attached
 #define NUMLEDS 24    // Number of leds in the strip
 
-const char HOSTNAME[] = "ESP8266_01";   // Friedly hostname
+const char HOSTNAME[] = "McLighting01";   // Friedly hostname
 
-#define ENABLE_OTA    // If defined, enable Arduino OTA code.
-
-#define ENABLE_MQTT   // If defined, enable MQTT client code.
+#define HTTP_OTA             // If defined, enable ESP8266HTTPUpdateServer OTA code
+//#define ENABLE_OTA         // If defined, enable Arduino OTA code
+#define ENABLE_AMQTT         // If defined, enable Async MQTT code
+//#define ENABLE_MQTT        // If defined, enable MQTT client code
 ```
 
-If you don't want to use [Arduino OTA](http://esp8266.github.io/Arduino/versions/2.0.0/doc/ota_updates/ota_updates.html) functionality, comment or delete the "ENABLE_OTA" line, e.g. `//#define ENABLE_OTA`.
+If you don't want to use [Arduino OTA](http://esp8266.github.io/Arduino/versions/2.0.0/doc/ota_updates/ota_updates.html) or [ESP8266HTTPUpdateServer](https://www.esp8266.com/wiki/doku.php?id=ota-over-the-air-esp8266) functionality, comment or delete the "HTTP_OTA" and "ENABLE_OTA" line, e.g. `//#define ENABLE_OTA`.
 
-If you don't want to use [MQTT-API](MQTT-API) functionality, comment or delete the "ENABLE_MQTT" line, e.g. `//#define ENABLE_MQTT`. Make sure that you set a unique mqtt_clientid for each McLighting.
+If you don't want to use [MQTT](MQTT-API) functionality, comment or delete the "ENABLE_AMQTT" and "ENABLE_MQTT" line, e.g. `//#define ENABLE_AMQTT`. Make sure that you set a unique mqtt_clientid for each McLighting.
 
 Now you have done everything to get all the dependencies. You should now be able to build the software by choosing "Sketch" > "Verify / Compile" (or clicking the tick mark in the tool bar).
 
