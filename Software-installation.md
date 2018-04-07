@@ -96,3 +96,5 @@ Next step is to upload the webpages to the ESP8266. This is done that way:
 4. Optional: Upload the [edit.htm.gz](../blob/master/Arduino/McLighting/data/edit.htm.gz) to get a editor for your filesystem via [http://YOUR_ESP8266_HOSTNAME_OR_IP/upload](http://YOUR_ESP8266_HOSTNAME_OR_IP/upload).
 
 If upload doesn't work, please check if your setting for "Flash size" in the Arduino IDE is correct (at least 128K SPIFFS size).
+
+Alternatively you can upload the files via this PlugIn: https://github.com/esp8266/arduino-esp8266fs-plugin
