@@ -22,6 +22,8 @@ Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the foll
 - Adafruit NeoPixel by @adafruit (tested with 1.1.6)  
   https://github.com/adafruit/Adafruit_NeoPixel
 - ArduinoJson by @bblanchon (tested with 5.13.1)  
+  https://github.com/bblanchon/ArduinoJson 
+
   Only when you have activated Homeassistant integration in definitions.h.  
   https://arduinojson.org/
 - AMQTT integration (enabled by default)
