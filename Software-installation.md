@@ -16,8 +16,6 @@ Set "IwIP Variant" to "v2 Higher Bandwidth".
 
 ![Board settings](https://raw.githubusercontent.com/toblum/McLighting/master/documentation/pics/board_settings.png)
 
-Now hit "Ctrl + U" oder click on the right arrow button to start compilation and uploading. This could take a while.
-
 ## Used Libraries
 Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the following libraries by searching for them and installing:
 - WiFiManager by @tzapu (tested with version 0.12.0)  
@@ -76,7 +74,7 @@ Now you have done everything to get all the dependencies. You should now be able
 
 Please verify that you have connected the ESP board correctly to your computer via USB and that the correct COM port is chosen.
 
-Now you should be able to upload the compiled sketch to the board via "Sketch" > "Upload" (or by clicking the right arrow in the tool bar).
+Now you should be able to upload the compiled sketch to the board via "Sketch" > "Upload" (hit "Ctrl + U" or by clicking the right arrow in the tool bar). This could take a while for the first compilation.
 
 ## Connecting to your WiFi
 The next step is to connect the ESP8266 to your wifi. The project uses the great [WiFiManger library](https://github.com/tzapu/WiFiManager) to provide a captive portal.
