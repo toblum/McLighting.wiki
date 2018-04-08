@@ -54,3 +54,24 @@ Example:
 
 ## Homeassistant config
 You can find a sample config [here](https://github.com/toblum/McLighting/blob/master/clients/HomeAssistant/light.yaml).
+
+## Homeassistant MQTT Auto-Discovery
+To use the [MQTT Auto-Discovery feature](https://www.home-assistant.io/docs/mqtt/discovery/) (Plug & Play), 
+- Uncomment `#define MQTT_HOME_ASSISTANT_SUPPORT` in `definitions.h`
+- Use AMQTT `#define ENABLE_AMQTT` in `definitions.h`
+
+While compiling on Arduino IDE make sure to select "Tools" -> "IwIP Variant" -> "Higher Bandwidth" 
+![Board settings](https://raw.githubusercontent.com/toblum/McLighting/master/documentation/pics/board_settings.png)
+
+On the Homeassistant side:
+- Enable MQTT Discovery in `configuration.yaml`
+```
+mqtt:
+  broker: 192.168.0.xxx
+  port: 1883
+  client_id: home-assistant
+  keepalive: 60
+  discovery: true
+  discovery_prefix: homeassistant
+```
+- Restart Homeassistant and now McLighting will automatically show up in your dashboard.
