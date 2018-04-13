@@ -171,7 +171,8 @@ Status JSON (see /status)
 ```
 
 ```HTTP
-[GET] /<lightmode> HTTP/1.0
+[GET] /<lightmode> HTTP/1.0  
+Note: Deprecated in v2, use /set_mode instead. Will be removed in future versions.
 
 Where <lightmode> is one of the following:
 - all (Turn all LEDs on in the given or previously set color.)
