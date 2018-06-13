@@ -11,8 +11,11 @@ http://arduino.esp8266.com/stable/package_esp8266com_index.json
 Go to "Tools" > "Board: <some board>" > "Boards Manager ...", search for "esp" and install the "esp8266 by ESP8266 Community" in version 2.4.1 (https://github.com/esp8266/Arduino):
 ![Preferences](https://raw.githubusercontent.com/toblum/McLighting/master/documentation/pics/arduino_boards_manager.png)
 
-Now go to "Tools" > "Board: <some board>" and choose "NodeMCU 1.0 (ESP-12E Module)", set CPU frequency to 80 MHz, and Flash size to "4M (1M SPIFFS)" (ESP_01 user, please choose "512K (64K SPIFFS)") leave upload speed at 115200 (you could try to set it higher if it makes no problems). Select the right COM port.  
+Now go to "Tools" > "Board: <some board>" and choose "NodeMCU 1.0 (ESP-12E Module)", set CPU frequency to 80 MHz, and Flash size to "4M (1M SPIFFS)" leave upload speed at 115200 (you could try to set it higher if it makes no problems). Select the right COM port.  
 Set "IwIP Variant" to "v2 Higher Bandwidth".
+
+**Note for ESP-01 users (boards with only 512k of memory):**  
+Have a look [here](https://github.com/carlymx/SPIFFS-Mod-for-ESP8266). User @carlymx has provided detailed instructions.
 
 ![Board settings](https://raw.githubusercontent.com/toblum/McLighting/master/documentation/pics/board_settings.png)
 
