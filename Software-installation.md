@@ -27,7 +27,7 @@ Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the foll
   https://github.com/Links2004/arduinoWebSockets
 - Adafruit NeoPixel by @adafruit (tested with 1.1.6)  
   https://github.com/adafruit/Adafruit_NeoPixel
-- ArduinoJson by @bblanchon (tested with 6.0.1)  
+- ArduinoJson by @bblanchon (tested with 6.1.0-beta)  
   https://github.com/bblanchon/ArduinoJson 
 
   Only when you have activated Homeassistant integration in definitions.h.  
