@@ -235,8 +235,6 @@ b: Value for blue (0-255)
 or:
 rgb: Value for color as HEX RGB value, e.g. 04d2ff
 
-d: Value for delay as ms (0-255)
-
 s: Value for speed (0-255)
 
 c: Value for brightness (0-100)
