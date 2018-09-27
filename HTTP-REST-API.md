@@ -229,6 +229,21 @@ Activates the given animation mode.
 Parameter:
 m: Value for mode (0-n), see /get_modes for animation id
 
+r: Value for red (0-255)
+g: Value for green (0-255)
+b: Value for blue (0-255)
+or:
+rgb: Value for color as HEX RGB value, e.g. 04d2ff
+
+d: Value for delay as ms (0-255)
+
+s: Value for speed (0-255)
+
+c: Value for brightness (0-100)
+or:
+p: Value for brightness (0-255) 
+
+
 Result: [application/json]
 Status JSON (see /status)
 ```
