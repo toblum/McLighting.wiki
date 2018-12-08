@@ -21,26 +21,26 @@ Have a look [here](https://github.com/carlymx/SPIFFS-Mod-for-ESP8266). User @car
 
 ## Used Libraries
 Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the following libraries by searching for them and installing:
-- WiFiManager by @tzapu (tested with version 0.12.0)  
+- WiFiManager by @tzapu (tested with version 0.14.0)  
   https://github.com/tzapu/WiFiManager
-- WebSockets by @Links2004 (tested with version 2.1.0)  
+- WebSockets by @Links2004 (tested with version 2.1.2)  
   https://github.com/Links2004/arduinoWebSockets
-- Adafruit NeoPixel by @adafruit (tested with 1.1.6)  
+- Adafruit NeoPixel by @adafruit (tested with 1.1.7)  
   https://github.com/adafruit/Adafruit_NeoPixel
-- ArduinoJson by @bblanchon (tested with 6.4.0-beta)  
+- ArduinoJson by @bblanchon (tested with 6.6.0-beta)  
   https://github.com/bblanchon/ArduinoJson 
 
   Only when you have activated Homeassistant integration in definitions.h.  
   https://arduinojson.org/
 - AMQTT integration (enabled by default)
-  - Async MQTT by @marvinroger (tested with 0.8.1)  
+  - Async MQTT by @marvinroger (tested with 0.8.2)  
     Only when you have activated AMQTT in definitions.h.  
     https://github.com/marvinroger/async-mqtt-client
   - Needs ESPAsyncTCP:
     https://github.com/me-no-dev/ESPAsyncTCP  
     (Download the library repository as ZIP. Load that library into to Arduino software by: "Sketch > Include Library > Add .ZIP Library".)
 - MQTT (Alternative to AMQTT)
-  - PubSubClient by @knolleary (tested with 2.6.0)
+  - PubSubClient by @knolleary (tested with 2.7.0)
     Only when you have activated MQTT in definitions.h.
     https://github.com/knolleary/pubsubclient/
 - WS2812FX by kitesurfer1404 (enabled by default)
