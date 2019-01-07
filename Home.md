@@ -1,6 +1,9 @@
 ## Welcome to the McLighting wiki!
 
+Here we have collected some useful information to get started with McLighting.
+
 ### Installation
+
 * [Software installation](Software-installation)
 * [Hardware](Hardware)
 * [Button control](Button-control)
