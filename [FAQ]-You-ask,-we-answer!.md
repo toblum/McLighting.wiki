@@ -12,7 +12,37 @@ and edit the blow below that
 ```
 
 ***
+## My green and blue colors are swapped... How do I fix the color order?
 
+In **McLighting.ino**, goto the section that starts with `#include <WS2812FX.h>`. The default color order is **GRB**, modify the color order until the strip shows the correct colors(in this example, **GRB** becomes **BRG**).
+
+```c
+WS2812FX strip = WS2812FX(NUMLEDS, PIN, NEO_BRG + NEO_KHZ800);
+```
+***
+## I want to use [NeoPixelBus](https://github.com/Makuna/NeoPixelBus), is it possible?
+
+In **definitions.h**, only use one of the following methods below
+
+- To use DMA method uncomment `#define USE_WS2812FX_DMA`, uses GPIO3/RX pin
+- To use UART1 method uncomment `#define USE_WS2812FX_UART1`, uses GPIO2/D4 pin
+- To use UART1 method uncomment `#define USE_WS2812FX_UART2`, uses GPIO1/TX pin
+
+Note: PIN argument is ignored when using any of the above methods. Due to hardware limitations, only those pins mentioned here are linked to the corresponding methods.
+
+***
+## How can I update the firmware?
+
+You have two choices,
+1. HTTP method(default): `#define HTTP_OTA` is enabled in **definitions.h**, Goto http://<IP_ADDRESS>/update and upload compiled firmware.bin
+2. Arduino OTA: Uncomment `#define ENABLE_OTA` is not enabled by default in **definitions.h**. If enabled use port 8266 to upload using PIO/Arduino IDE
+
+***
+## I am using Home Assistant, Mclighting can show up automatically on the Dash-board?
+
+All documents to setup Auto-discovery can be found [here](https://github.com/toblum/McLighting/wiki/Homeassistant-integration#homeassistant-mqtt-auto-discovery). Note that sliders for speed need to be setup correctly, where one can use the [light.yaml](https://github.com/toblum/McLighting/blob/master/clients/HomeAssistant/light.yaml) as an template. If one changes the **HOSTNAME** (`const char HOSTNAME[] = "McLighting01";`) in **definitions.h**, corresponding topics in the automations have to be changed.
+
+***
 ## Ask another Question!
 
 Here comes the answer!
