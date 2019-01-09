@@ -1,5 +1,3 @@
-## Autocycling
-
 Starting from 30.09.2017 there is now a way to auto cycle through the modes. In definitions.h you can define what modes are cycled through:
 
     // parameters for automatically cycling favorite patterns 
