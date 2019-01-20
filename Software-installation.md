@@ -1,5 +1,7 @@
 You need to complete the following steps to build your development environment that enables you to flash the Mc Lighting software to the ESP8622.
 
+For instructions to setup McLighting using PlatformIO, see here: https://youtu.be/7axaXO8cFo8
+
 ## Arduino Software (tested with 1.8.5)
 Download and install the arduino software (IDE) at https://www.arduino.cc/en/Main/Software
 
