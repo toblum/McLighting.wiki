@@ -47,3 +47,9 @@ You have two choices:
 
 All documents to setup Auto-discovery can be found [here](https://github.com/toblum/McLighting/wiki/Homeassistant-integration#homeassistant-mqtt-auto-discovery).\
 Note that sliders for speed need to be setup correctly, where one can use the [`light.yaml`](https://github.com/toblum/McLighting/blob/master/clients/HomeAssistant/light.yaml) as an template. If one changes the **HOSTNAME** (`const char HOSTNAME[] = "McLighting01";`) in **definitions.h**, corresponding topics in the automations have to be changed.
+
+***
+
+### I started McLighting for the first time and I get the message 'Couldn't find "/stripstate.json" -> Failure!'
+
+This is no "real error" and normal for the first start. McLighting didn't store the state so far. If you send a command for the first time, this message will disappear.
