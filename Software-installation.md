@@ -1,58 +1,68 @@
-You need to complete the following steps to build your development environment that enables you to flash the Mc Lighting software to the ESP8622.
+You need to complete the following steps to build your development environment that enables you to flash the McLighting software to your ESP8622.
 
 For instructions to setup McLighting using PlatformIO, see here: https://youtu.be/7axaXO8cFo8
 
-## Arduino Software (tested with 1.8.5)
-Download and install the arduino software (IDE) at https://www.arduino.cc/en/Main/Software
 
-## ESP8266 board support for arduino IDE
-In the Arduino IDE open the preferences dialog and enter the following URL as "Additional Boards Manger URL":
-http://arduino.esp8266.com/stable/package_esp8266com_index.json
+
+## Setup the Arduiono IDE
+
+Download and install the Arduino IDE (tested with 1.8.5) from https://www.arduino.cc/en/Main/Software
+
+
+
+In the Arduino IDE, open the preferences dialog and enter the following URL as "Additional Boards Manger URL" as shown below: `http://arduino.esp8266.com/stable/package_esp8266com_index.json`
 ![Preferences](https://raw.githubusercontent.com/toblum/McLighting/master/documentation/pics/arduino_preferences.png)
 
-Go to "Tools" > "Board: <some board>" > "Boards Manager ...", search for "esp" and install the "esp8266 by ESP8266 Community" in version 2.4.1 (https://github.com/esp8266/Arduino):
+
+
+Close the dialoge box and go to "Tools" > "Board: `<some board>`" > "Boards Manager ...". Another window will pop up. Here search for "esp" and install "esp8266 by ESP8266 Community" in version 2.4.1.
+
 ![Preferences](https://raw.githubusercontent.com/toblum/McLighting/master/documentation/pics/arduino_boards_manager.png)
 
-Now go to "Tools" > "Board: <some board>" and choose "NodeMCU 1.0 (ESP-12E Module)", set CPU frequency to 80 MHz, and Flash size to "4M (1M SPIFFS)" leave upload speed at 115200 (you could try to set it higher if it makes no problems). Select the right COM port.  
-Set "IwIP Variant" to "v2 Higher Bandwidth".
+Again close this window and go to "Tools" > "Board: <some board>" and here choose "NodeMCU 1.0 (ESP-12E Module)".
 
-**Note for ESP-01 users (boards with only 512k of memory):**  
-Have a look [here](https://github.com/carlymx/SPIFFS-Mod-for-ESP8266). User @carlymx has provided detailed instructions.
+After that you should make some more tweaks:
+
+- Set the CPU frequency to 80 MHz
+- Set the Flash Size to "4M (1M SPIFFS)".
+- Set the upload speed to 115200 (you could try to set it higher, but it could cause problems).
+- Select the right COM port.  
+- Set "IwIP Variant" to "v2 Higher Bandwidth".
+
+> **Note for ESP-01 users (boards with only 512k of memory):**  
+> Have a look [here](https://github.com/carlymx/SPIFFS-Mod-for-ESP8266). User @carlymx has provided detailed instructions.
 
 ![Board settings](https://raw.githubusercontent.com/toblum/McLighting/master/documentation/pics/board_settings.png)
 
+
+
 ## Used Libraries
+
 Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the following libraries by searching for them and installing:
-- WiFiManager by @tzapu (tested with version 0.14.0)  
-  https://github.com/tzapu/WiFiManager
-- WebSockets by @Links2004 (tested with version 2.1.2)  
-  https://github.com/Links2004/arduinoWebSockets
-- Adafruit NeoPixel by @adafruit (tested with 1.1.7)  
-  https://github.com/adafruit/Adafruit_NeoPixel
-- ArduinoJson by @bblanchon (tested with 6.6.0-beta)  
-  https://github.com/bblanchon/ArduinoJson 
+- [WiFiManager](https://github.com/tzapu/WiFiManager) by @tzapu (tested with version 0.14.0)  
+- [WebSockets](https://github.com/Links2004/arduinoWebSockets) by @Links2004 (tested with version 2.1.2)  
+- [Adafruit NeoPixel](https://github.com/adafruit/Adafruit_NeoPixel) by @adafruit (tested with 1.1.7)  
+- [ArduinoJson](https://github.com/bblanchon/ArduinoJson ) by @bblanchon (tested with 6.6.0-beta)  
 
   Only when you have activated Homeassistant integration in definitions.h.  
   https://arduinojson.org/
 - AMQTT integration (enabled by default)
-  - Async MQTT by @marvinroger (tested with 0.8.2)  
+  - [Async MQTT](https://github.com/marvinroger/async-mqtt-client) by @marvinroger (tested with 0.8.2)  
     Only when you have activated AMQTT in definitions.h.  
-    https://github.com/marvinroger/async-mqtt-client
-  - Needs ESPAsyncTCP:
-    https://github.com/me-no-dev/ESPAsyncTCP  
+  - Needs [ESPAsyncTCP](https://github.com/me-no-dev/ESPAsyncTCP):  
     (Download the library repository as ZIP. Load that library into to Arduino software by: "Sketch > Include Library > Add .ZIP Library".)
 - MQTT (Alternative to AMQTT)
-  - PubSubClient by @knolleary (tested with 2.7.0)
+  - [PubSubClient](https://github.com/knolleary/pubsubclient/) by @knolleary (tested with 2.7.0)
     Only when you have activated MQTT in definitions.h.
-    https://github.com/knolleary/pubsubclient/
 - WS2812FX by kitesurfer1404 (enabled by default)
+
   - Go to: https://github.com/kitesurfer1404/WS2812FX and download the library repository as ZIP.  
     Load that library into to Arduino software by: "Sketch > Include Library > Add .ZIP Library".
 - NeoAnimationFX by @debsahu (Alternative to WS2812FX)
-  - Go to: https://github.com/debsahu/NeoAnimationFX and download the library repository as ZIP.  
+
+  - Go to: https://github.com/debsahu/NeoAnimationFX and download the library repository as ZIP. 
     Load that library into to Arduino software by: "Sketch > Include Library > Add .ZIP Library".
-  - Needs NeoPixelBus by @Makuna (tested with 2.2.9)  
-    https://github.com/Makuna/NeoPixelBus  
+  - Needs [NeoPixelBus](https://github.com/Makuna/NeoPixelBus) by @Makuna (tested with 2.2.9)  
     Install via library manager  
 
   
@@ -77,11 +87,14 @@ If you don't want to use [MQTT](MQTT-API) functionality, comment or delete the "
 
 Now you have done everything to get all the dependencies. You should now be able to build the software by choosing "Sketch" > "Verify / Compile" (or clicking the tick mark in the tool bar).
 
-Please verify that you have connected the ESP board correctly to your computer via USB and that the correct COM port is chosen.
+> Please verify that you have connected the ESP board correctly to your computer via USB and that the correct COM port is chosen.
 
 Now you should be able to upload the compiled sketch to the board via "Sketch" > "Upload" (hit "Ctrl + U" or by clicking the right arrow in the tool bar). This could take a while for the first compilation.
 
+
+
 ## Connecting to your WiFi
+
 The next step is to connect the ESP8266 to your wifi. The project uses the great [WiFiManger library](https://github.com/tzapu/WiFiManager) to provide a captive portal.
 
 The steps are shown in detail here: https://github.com/tzapu/WiFiManager#how-it-works
@@ -92,7 +105,7 @@ I also created a little video that shows the steps:
 If you have eabled [MQTT-API](MQTT-API) you should enter your credentials here.
 
 In short words:
-* Start up your ESP8266, the little LED on the module should blink now and the LEDs should all green.
+* Start up your ESP8266, the little LED on the module should blink now and the LEDs should all be green.
 * The ESP8266 opens up a new WiFi Network with the name you provided in the [definitions.h](../blob/master/Arduino/McLighting/definitions.h).
 * Connect your PC or Smartphone to the Wifi and follow the steps to provide your WiFi credentials.
 * The ESP8266 restarts and should be reachable via it's name or IP (have a look at the debug output in the Arduino software).
@@ -103,7 +116,7 @@ Next step is to upload the webpages to the ESP8266. This is done that way:
 1. Go to [http://YOUR_ESP8266_HOSTNAME_OR_IP/upload](http://YOUR_ESP8266_HOSTNAME_OR_IP/upload).
 2. A simple upload form should appear.
 3. Upload the [index.htm](../blob/master/clients/web/build/index.htm) from the "McLighting\clients\web\build" directory. You should see a blank page as a result.
-4. Optional: Upload the [edit.htm.gz](../blob/master/Arduino/McLighting/data/edit.htm.gz) to get a editor for your filesystem via [http://YOUR_ESP8266_HOSTNAME_OR_IP/upload](http://YOUR_ESP8266_HOSTNAME_OR_IP/upload).
+   4. Optional: Upload the [edit.htm.gz](../blob/master/Arduino/McLighting/data/edit.htm.gz) to get a editor for your filesystem via [http://YOUR_ESP8266_HOSTNAME_OR_IP/upload](http://YOUR_ESP8266_HOSTNAME_OR_IP/upload).
 
 If upload doesn't work, please check if your setting for "Flash size" in the Arduino IDE is correct (at least 128K SPIFFS size).
 
