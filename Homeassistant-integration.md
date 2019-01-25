@@ -2,8 +2,8 @@ The integration into Homeassistant is enabled by default. You could enable/disab
 
 ## MQTT topics
 When you have Homeassistant integration enabled, there are three additional topics available:
-* home/**HOSTNAME**_ha/state/in
-* home/**HOSTNAME**_ha/state/out
+* `home/HOSTNAME_ha/state/in`
+* `home/HOSTNAME_ha/state/out`
 Where **HOSTNAME** is the current hostname set in definitions.h.
 
 ### in-topic format

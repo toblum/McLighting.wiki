@@ -2,7 +2,13 @@ You need to complete the following steps to build your development environment t
 
 For instructions to setup McLighting using PlatformIO, see here: https://youtu.be/7axaXO8cFo8
 
+#### Table of contents:
 
+- [Setup the Arduiono IDE](https://github.com/toblum/McLighting/wiki/Software-installation#setup-the-arduiono-ide)
+  - [Used Libraries](https://github.com/toblum/McLighting/wiki/Software-installation#used-libraries)
+- [Compiling and upload](https://github.com/toblum/McLighting/wiki/Software-installation#compiling-and-upload)
+- [Connecting to your WiFi](https://github.com/toblum/McLighting/wiki/Software-installation#connecting-to-your-wifi)
+- [Upload the webpage to the SPIFFS filesystem](https://github.com/toblum/McLighting/wiki/Software-installation#upload-the-webpage-to-the-spiffs-filesystem)
 
 ## Setup the Arduiono IDE
 
