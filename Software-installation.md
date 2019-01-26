@@ -10,7 +10,7 @@ For instructions to setup McLighting using PlatformIO, see here: https://youtu.b
 - [Connecting to your WiFi](https://github.com/toblum/McLighting/wiki/Software-installation#connecting-to-your-wifi)
 - [Upload the webpage to the SPIFFS filesystem](https://github.com/toblum/McLighting/wiki/Software-installation#upload-the-webpage-to-the-spiffs-filesystem)
 
-## Setup the Arduiono IDE
+## Setup the Arduino IDE
 
 Download and install the Arduino IDE (tested with 1.8.5) from https://www.arduino.cc/en/Main/Software
 
@@ -30,7 +30,7 @@ Again close this window and go to "Tools" > "Board: <some board>" and here choos
 After that you should make some more tweaks:
 
 - Set the CPU frequency to 80 MHz
-- Set the Flash Size to "4M (1M SPIFFS)".
+- Set the Flash Size to **"4M (1M SPIFFS)"**. <-- Double check this!
 - Set the upload speed to 115200 (you could try to set it higher, but it could cause problems).
 - Select the right COM port.  
 - Set "IwIP Variant" to "v2 Higher Bandwidth".
