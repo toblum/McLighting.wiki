@@ -53,3 +53,9 @@ Note that sliders for speed need to be setup correctly, where one can use the [`
 ### I started McLighting for the first time and I get the message 'Couldn't find "/stripstate.json" -> Failure!'
 
 This is no "real error" and normal for the first start. McLighting didn't store the state so far. If you send a command for the first time, this message will disappear.
+
+***
+
+### I uploaded the index.htm file but can't open the webpage.
+
+Try to open http://<YOUR_IP>/list?dir=/ and check the result. This should list all the uploaded files. If you just get "[]" as result, please check your Arduino IDE settings (see [here](https://github.com/toblum/McLighting/wiki/Software-installation#setup-the-arduino-ide)), especially the "Flash size".
