@@ -1,6 +1,7 @@
 You need to complete the following steps to build your development environment that enables you to flash the McLighting software to your ESP8622.
 
-For instructions to setup McLighting using PlatformIO, see here: https://youtu.be/7axaXO8cFo8
+For instructions to setup McLighting using PlatformIO, see here:
+[![YouTube-McLighting-PIO](http://img.youtube.com/vi/7axaXO8cFo8/0.jpg)](http://www.youtube.com/watch?v=7axaXO8cFo8)
 
 #### Table of contents:
 
