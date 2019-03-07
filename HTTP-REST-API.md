@@ -220,7 +220,7 @@ Sets the lightmode where `<lightmode>` is one of the following:
 
 #### Parameters
 
-> Give either the red, green and blue value seperate (as an integer ranging from 0 to 255) or give as a single RGB hex value
+> Give either the red, green and blue value separate (as an integer ranging from 0 to 255) or give as a single RGB hex value
 
 ```
 r: Value for red (0-255)
@@ -233,20 +233,26 @@ rgb: Value for color as HEX RGB value, e.g. 04d2ff
 d: Value for delay as ms (0-255)
 ```
 
+### `[GET] /pixelconf HTTP/1.0`
+
+Change LED settings on  the fly
+
+#### Parameters
+```
+ct: Number of pixels (number)
+rgbo: RGB Pixel Order (grb/gbr/rgb/rbg/brg/bgr)
+pin: GPIO PIN for data line (16/5/4/0/2/14/12/13/15/3/1)
+```
+
 #### Response
 
-> This returns the full `[GET] /status` JSON
+> This returns the full `[GET] /pixelconf` JSON
 
 ```json
 {
-  "mode": 5,
-  "delay_ms": 50,
-  "brightness": 128,
-  "color": [
-    0,
-    0,
-    0
-  ]
+  "pixel_count": 24,
+  "rgb_order": 52,
+  "pin": 14
 }
 ```
 
@@ -254,7 +260,7 @@ d: Value for delay as ms (0-255)
 
 ### `[GET] /get_modes HTTP/1.0 (Version >= 2.0)`
 
-Returns the list of avilable animation modes as JSON.
+Returns the list of available animation modes as JSON.
 
 ```
 [
