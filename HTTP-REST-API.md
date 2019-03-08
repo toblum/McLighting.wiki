@@ -233,11 +233,31 @@ rgb: Value for color as HEX RGB value, e.g. 04d2ff
 d: Value for delay as ms (0-255)
 ```
 
+#### Response
+
+> This returns the full `[GET] /status` JSON
+
+```json
+{
+  "mode": 5,
+  "delay_ms": 50,
+  "brightness": 128,
+  "color": [
+    0,
+    0,
+    0
+  ]
+}
+```
+
+<hr />
+
 ### `[GET] /pixelconf HTTP/1.0`
 
 Change LED settings on  the fly
 
 #### Parameters
+
 ```
 ct: Number of pixels (number)
 rgbo: RGB Pixel Order (grb/gbr/rgb/rbg/brg/bgr)
@@ -245,8 +265,6 @@ pin: GPIO PIN for data line (16/5/4/0/2/14/12/13/15/3/1)
 ```
 
 #### Response
-
-> This returns the full `[GET] /pixelconf` JSON
 
 ```json
 {
