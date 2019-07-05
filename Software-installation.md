@@ -1,6 +1,6 @@
 You need to complete the following steps to build your development environment that enables you to flash the McLighting software to your ESP8622.
 
-For instructions to setup McLighting using PlatformIO, see here:
+For instructions to setup McLighting using PlatformIO, see here:\
 [![YouTube-McLighting-PIO](http://img.youtube.com/vi/7axaXO8cFo8/0.jpg)](http://www.youtube.com/watch?v=7axaXO8cFo8)
 
 #### Table of contents:
@@ -88,6 +88,9 @@ const char HOSTNAME[] = "McLighting01";   // Friedly hostname
 //#define ENABLE_MQTT        // If defined, enable MQTT client code
 ```
 
+> **Attention:**\
+> Starting with McLighting v2.2.1 you don't need to configure this before compilation. You do the PIN/RGBmode/NUMLEDS configuration later dynamically via REST calls.
+
 If you don't want to use [Arduino OTA](http://esp8266.github.io/Arduino/versions/2.0.0/doc/ota_updates/ota_updates.html) or [ESP8266HTTPUpdateServer](https://www.esp8266.com/wiki/doku.php?id=ota-over-the-air-esp8266) functionality, comment or delete the "HTTP_OTA" and "ENABLE_OTA" line, e.g. `//#define ENABLE_OTA`.
 
 If you don't want to use [MQTT](MQTT-API) functionality, comment or delete the "ENABLE_AMQTT" and "ENABLE_MQTT" line, e.g. `//#define ENABLE_AMQTT`. Make sure that you set a unique mqtt_clientid for each McLighting.
@@ -117,7 +120,10 @@ In short words:
 * Connect your PC or Smartphone to the Wifi and follow the steps to provide your WiFi credentials.
 * The ESP8266 restarts and should be reachable via it's name or IP (have a look at the debug output in the Arduino software).
 
-## Upload the webpage to the SPIFFS filesystem
+## Upload the webpage to the SPIFFS filesystem (not needed if you're on v2.2.1 or later)
+If you're on v2.2.1 or later McLighting has a built in HTML UI, so you don't need to upload it manually.
+
+**If you're on a version before 2.2.1, or want to use a alternative UI:**\
 Next step is to upload the webpages to the ESP8266. This is done that way:
 
 1. Go to [http://YOUR_ESP8266_HOSTNAME_OR_IP/upload](http://YOUR_ESP8266_HOSTNAME_OR_IP/upload).
@@ -128,3 +134,20 @@ Next step is to upload the webpages to the ESP8266. This is done that way:
 If upload doesn't work, please check if your setting for "Flash size" in the Arduino IDE is correct (at least 128K SPIFFS size).
 
 Alternatively you can upload the files via this PlugIn: https://github.com/esp8266/arduino-esp8266fs-plugin
+
+
+## Configure PIN / RGB mode / NUMLEDS (only for v2.2.1 or later)
+You should be able now to open the McLighting UI by calling: http://YOUR_ESP8266_HOSTNAME_OR_IP/ but most likely it won't react to your commands. This is because you need to tell McLighting where your strip is connected, which RGB mode to use an how many LEDs your strip has. You do this by just calling:\ 
+**http://YOUR_ESP8266_HOSTNAME_OR_IP/pixelconf?ct=16&rgbo=grb&pin=4**
+
+You can use the following parameters:
+
+1. **Number of LEDs** (ct)  
+   Set the ct parameter to the number of LEDs
+2. **RGB mode** (rgbo)  
+   RGB Pixel Order (grb/gbr/rgb/rbg/brg/bgr)
+   "grb" is a good guess, if you're unsure.
+3. **PIN** (pin)  
+   Choose the PIN where you connected the strip data line: (16/5/4/0/2/14/12/13/15/3/1)
+
+
