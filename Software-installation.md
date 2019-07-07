@@ -47,31 +47,36 @@ After that you should make some more tweaks:
 
 Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the following libraries by searching for them and installing:
 - [WiFiManager](https://github.com/tzapu/WiFiManager) by @tzapu (tested with version 0.14.0)  
-- [WebSockets](https://github.com/Links2004/arduinoWebSockets) by @Links2004 (tested with version 2.1.2)  
-- [Adafruit NeoPixel](https://github.com/adafruit/Adafruit_NeoPixel) by @adafruit (tested with 1.1.7)  
-- [ArduinoJson](https://github.com/bblanchon/ArduinoJson ) by @bblanchon (tested with 6.6.0-beta)  
-
+- [WebSockets](https://github.com/Links2004/arduinoWebSockets) by @Links2004 (tested with version 2.1.4)  
+- [Adafruit NeoPixel](https://github.com/adafruit/Adafruit_NeoPixel) by @adafruit (tested with 1.2.3)  
+- [ArduinoJson](https://github.com/bblanchon/ArduinoJson ) by @bblanchon (tested with 6.11.1)  
   Only when you have activated Homeassistant integration in definitions.h.  
   https://arduinojson.org/
+
 - AMQTT integration (enabled by default)
   - [Async MQTT](https://github.com/marvinroger/async-mqtt-client) by @marvinroger (tested with 0.8.2)  
     Only when you have activated AMQTT in definitions.h.  
   - Needs [ESPAsyncTCP](https://github.com/me-no-dev/ESPAsyncTCP):  
     (Download the library repository as ZIP. Load that library into to Arduino software by: "Sketch > Include Library > Add .ZIP Library".)
+
 - MQTT (Alternative to AMQTT)
   - [PubSubClient](https://github.com/knolleary/pubsubclient/) by @knolleary (tested with 2.7.0)
     Only when you have activated MQTT in definitions.h.
+
 - WS2812FX by kitesurfer1404 (enabled by default)
+  - [WS2812FX](https://github.com/kitesurfer1404/WS2812FX) by @Harm Aldick (tested with 1.2.0)
 
-  - Go to: https://github.com/kitesurfer1404/WS2812FX and download the library repository as ZIP.  
-    Load that library into to Arduino software by: "Sketch > Include Library > Add .ZIP Library".
 - NeoAnimationFX by @debsahu (Alternative to WS2812FX)
-
   - Go to: https://github.com/debsahu/NeoAnimationFX and download the library repository as ZIP. 
     Load that library into to Arduino software by: "Sketch > Include Library > Add .ZIP Library".
   - Needs [NeoPixelBus](https://github.com/Makuna/NeoPixelBus) by @Makuna (tested with 2.2.9)  
     Install via library manager  
 
+- E.131 (if enabled)
+  - [ESPAsyncUDP](https://github.com/me-no-dev/ESPAsyncUDP) by @me-no-dev
+    Only when you have activated E131 in definitions.h.  
+    (Download the library repository as ZIP. Load that library into to Arduino software by: "Sketch > Include Library > Add .ZIP Library".)
+  - [ESPAsyncE131](https://github.com/forkineye/ESPAsyncE131) by @forkineye (tested with 1.0.0)
   
 ## Compiling and upload
 Now open the MC Lighting Arduino sketch in the IDE via "File" > "Open ...". Have a look at the "definitions.h" and change the values here to fit your setup:
