@@ -13,6 +13,8 @@ Alternative assembly with level shifter (something like [this](https://www.adafr
 
 Be careful when Assembling. The LED strips are quite sensitive concerning power supply. See [the Neopixel Uberguide](https://learn.adafruit.com/adafruit-neopixel-uberguide) for more information.
 
+> Note: For circuit layout shown above, LED_PIN in definitions.h must be changed from 14 to 5.
+
 Parts via:
 - https://github.com/squix78/esp8266-fritzing-parts
 - https://github.com/adafruit/Fritzing-Library/
